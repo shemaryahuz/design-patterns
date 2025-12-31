@@ -1,0 +1,19 @@
+package BehavioralPatterns.Memento.shapes;
+
+import java.awt.*;
+
+public interface Shape {
+    int getX();
+
+    int getY();
+
+    int getWidth();
+
+    int getHeight();
+
+    void move(int x, int y);
+
+    void draw(Graphics g);
+
+    Shape clone();
+}
